@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">7 Mukhi Rudraksha</title>
+  <desc id="desc">Stylized 7 Mukhi rudraksha bead illustration</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0e8dd"/>
+      <stop offset="100%" stop-color="#b06f36"/>
+    </linearGradient>
+    <radialGradient id="bead" cx="48%" cy="28%" r="74%">
+      <stop offset="0%" stop-color="#ae5822"/>
+      <stop offset="100%" stop-color="#55240e"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="220" rx="24" fill="url(#bg)"/>
+  <ellipse cx="160" cy="112" rx="80" ry="86" fill="url(#bead)"/>
+  <g stroke="#351708" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M160 34v157"/>
+    <path d="M136 39c7 24 7 123 0 146"/>
+    <path d="M184 39c-7 24-7 123 0 146"/>
+    <path d="M113 49c8 20 8 104 0 127"/>
+    <path d="M207 49c-8 20-8 104 0 127"/>
+    <path d="M92 67c10 16 10 74 0 90"/>
+    <path d="M228 67c-10 16-10 74 0 90"/>
+  </g>
+  <circle cx="160" cy="42" r="8" fill="#f4cd8a"/>
+</svg>

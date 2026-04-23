@@ -1,0 +1,374 @@
+/* Base Theme */
+:root {
+  --h-text: #1a2f3f;
+  --h-light: #f8fcff;
+  --h-card: rgba(255, 255, 255, 0.92);
+  --h-shadow: 0 16px 42px rgba(26, 47, 63, 0.14);
+  --h-accent: #ff6b6b;
+  --h-accent-rgb: 255, 107, 107;
+  --h-accent-light: #ffe0e0;
+}
+
+.horoscope-page {
+  min-height: 100vh;
+  padding: 34px 16px 72px;
+  color: var(--h-text);
+  background: linear-gradient(135deg, var(--h-light), #f0f5fb);
+}
+
+.horoscope-shell {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.horoscope-intro {
+  max-width: 760px;
+  margin-bottom: 24px;
+}
+
+.horoscope-breadcrumb {
+  display: inline-flex;
+  margin: 0 0 10px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 107, 107, 0.12);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.horoscope-intro h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5.4vw, 3.3rem);
+  line-height: 1.08;
+}
+
+.horoscope-intro p {
+  margin-top: 9px;
+  font-size: 1rem;
+  line-height: 1.62;
+  opacity: 0.85;
+}
+
+.sign-selector {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.sign-selector label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.sign-selector select {
+  border: 2px solid rgba(255, 107, 107, 0.28);
+  border-radius: 12px;
+  padding: 9px 12px;
+  font-size: 0.95rem;
+  background: white;
+  color: #1a2f3f;
+  cursor: pointer;
+}
+
+.sign-selector select:focus {
+  outline: none;
+  border-color: var(--h-accent);
+  box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.15);
+}
+
+.horoscope-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.horoscope-card {
+  border-radius: 18px;
+  background: var(--h-card);
+  box-shadow: var(--h-shadow);
+  padding: 22px;
+}
+
+.main-card {
+  grid-column: 1 / -1;
+}
+
+.sign-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.sign-icon {
+  width: 84px;
+  height: 84px;
+  filter: drop-shadow(0 6px 20px rgba(255, 107, 107, 0.22));
+}
+
+.sign-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.sign-header .dates {
+  margin: 3px 0 0;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+.prediction-block h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.prediction-block p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.88;
+}
+
+.detail-section {
+  margin-bottom: 16px;
+}
+
+.detail-section:last-child {
+  margin-bottom: 0;
+}
+
+.detail-section h4 {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.detail-value {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.lucky-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.lucky-grid div {
+  background: rgba(255, 107, 107, 0.06);
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+.lucky-grid span {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.75;
+  margin-bottom: 4px;
+}
+
+.lucky-grid p {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.traits-card h4 {
+  margin: 0 0 10px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.trait-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.trait-tag {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: rgba(255, 107, 107, 0.1);
+  color: #d64545;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.compat-tag {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: rgba(255, 165, 107, 0.1);
+  color: #c97a3a;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.health-card h4 {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.health-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.88;
+}
+
+/* Dynamic Sign Colors */
+.horoscope-page.sign-aries {
+  --h-accent: #e74c3c;
+  --h-accent-rgb: 231, 76, 60;
+  --h-accent-light: #fadbd8;
+}
+
+.horoscope-page.sign-taurus {
+  --h-accent: #27ae60;
+  --h-accent-rgb: 39, 174, 96;
+  --h-accent-light: #d5f4e6;
+}
+
+.horoscope-page.sign-gemini {
+  --h-accent: #f39c12;
+  --h-accent-rgb: 243, 156, 18;
+  --h-accent-light: #fef5e7;
+}
+
+.horoscope-page.sign-cancer {
+  --h-accent: #3498db;
+  --h-accent-rgb: 52, 152, 219;
+  --h-accent-light: #d6eaf8;
+}
+
+.horoscope-page.sign-leo {
+  --h-accent: #f1c40f;
+  --h-accent-rgb: 241, 196, 15;
+  --h-accent-light: #fef9e7;
+}
+
+.horoscope-page.sign-virgo {
+  --h-accent: #16a085;
+  --h-accent-rgb: 22, 160, 133;
+  --h-accent-light: #d1f2eb;
+}
+
+.horoscope-page.sign-libra {
+  --h-accent: #e91e63;
+  --h-accent-rgb: 233, 30, 99;
+  --h-accent-light: #fce4ec;
+}
+
+.horoscope-page.sign-scorpio {
+  --h-accent: #8e44ad;
+  --h-accent-rgb: 142, 68, 173;
+  --h-accent-light: #ebdef0;
+}
+
+.horoscope-page.sign-sagittarius {
+  --h-accent: #9b59b6;
+  --h-accent-rgb: 155, 89, 182;
+  --h-accent-light: #f4ecf7;
+}
+
+.horoscope-page.sign-capricorn {
+  --h-accent: #34495e;
+  --h-accent-rgb: 52, 73, 94;
+  --h-accent-light: #ebedef;
+}
+
+.horoscope-page.sign-aquarius {
+  --h-accent: #1abc9c;
+  --h-accent-rgb: 26, 188, 156;
+  --h-accent-light: #d1f2eb;
+}
+
+.horoscope-page.sign-pisces {
+  --h-accent: #2980b9;
+  --h-accent-rgb: 41, 128, 185;
+  --h-accent-light: #d6eaf8;
+}
+
+.horoscope-breadcrumb {
+  background: var(--h-accent-light) !important;
+  color: var(--h-accent);
+}
+
+.sign-selector label {
+  color: var(--h-accent);
+}
+
+.sign-selector select {
+  border-color: rgba(var(--h-accent-rgb), 0.28);
+}
+
+.sign-selector select:focus {
+  border-color: var(--h-accent);
+  box-shadow: 0 0 0 3px rgba(var(--h-accent-rgb), 0.15);
+}
+
+.trait-tag {
+  background: rgba(var(--h-accent-rgb), 0.1);
+  color: var(--h-accent);
+}
+
+.lucky-grid div {
+  background: rgba(var(--h-accent-rgb), 0.06);
+}
+
+@media (max-width: 980px) {
+  .horoscope-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-card {
+    grid-column: auto;
+  }
+
+  .lucky-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .horoscope-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .sign-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sign-icon {
+    width: 72px;
+    height: 72px;
+  }
+
+  .sign-selector {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sign-selector select {
+    width: 100%;
+  }
+
+  .lucky-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .horoscope-breadcrumb {
+    font-size: 0.75rem;
+  }
+}

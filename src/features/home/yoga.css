@@ -1,0 +1,67 @@
+.yoga-page {
+  min-height: 100vh;
+  padding: 34px 16px 72px;
+  background: linear-gradient(130deg, #e9fff4, #d8f4eb);
+  color: #1e3d32;
+}
+
+.yoga-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.yoga-path {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(38, 131, 91, 0.15);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.yoga-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 14px;
+}
+
+.yoga-box,
+.yoga-list {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 16px;
+  box-shadow: 0 12px 30px rgba(35, 118, 86, 0.16);
+}
+
+.yoga-box select {
+  margin-top: 6px;
+  width: 100%;
+  border: 1px solid rgba(35, 118, 86, 0.28);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.yoga-list {
+  display: grid;
+  gap: 8px;
+}
+
+.yoga-list button {
+  border: 1px solid rgba(35, 118, 86, 0.24);
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.yoga-list button.active {
+  background: #d5f0e2;
+}
+
+@media (max-width: 900px) {
+  .yoga-grid {
+    grid-template-columns: 1fr;
+  }
+}

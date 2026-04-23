@@ -1,0 +1,71 @@
+.zodiac {
+  background: linear-gradient(135deg, #fff, #f9fafb);
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.zodiac-title {
+  font-size: 32px;
+  color: #7b1e1e;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.zodiac-subtitle {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 45px;
+}
+
+/* GRID */
+.zodiac-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 35px;
+}
+
+/* CARD */
+.zodiac-card {
+  cursor: pointer;
+  padding: 15px;
+  transition: all 0.3s ease;
+}
+
+.zodiac-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ICON CIRCLE */
+.zodiac-icon {
+  width: 100px;
+  height: 100px;
+  margin: auto;
+  background: linear-gradient(135deg, #fdf2e9, #fde68a);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.zodiac-icon img {
+  width: 55px;
+  height: 55px;
+}
+
+/* HOVER EFFECT */
+.zodiac-card:hover .zodiac-icon {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #fde68a, #fbbf24);
+}
+
+/* TEXT */
+.zodiac-card h4 {
+  margin-top: 14px;
+  font-size: 15px;
+  color: #7b1e1e;
+  font-weight: 600;
+}

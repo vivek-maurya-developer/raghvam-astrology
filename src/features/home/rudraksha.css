@@ -1,0 +1,266 @@
+.rudraksha-page {
+  --rudraksha-primary: #9f1d1d;
+  --rudraksha-accent: #d93a3a;
+  --rudraksha-soft: #ffe9e9;
+  --rudraksha-text: #2b1b1b;
+  --rudraksha-border: #ecd8d8;
+  padding: 26px 14px 42px;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(217, 58, 58, 0.12) 0, rgba(217, 58, 58, 0) 42%),
+    radial-gradient(circle at 100% 0%, rgba(159, 29, 29, 0.12) 0, rgba(159, 29, 29, 0) 45%),
+    linear-gradient(180deg, #fff8f8 0%, #fff 100%);
+}
+
+.rudraksha-container {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+}
+
+.rudraksha-hero {
+  margin-bottom: 16px;
+}
+
+.rudraksha-hero p {
+  margin: 0;
+  color: #7f2e2e;
+  font-size: 0.95rem;
+}
+
+.rudraksha-title {
+  margin: 6px 0 0;
+  font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+  line-height: 1.2;
+  color: var(--rudraksha-text);
+}
+
+.rudraksha-toolbar {
+  background: #fff;
+  border: 1px solid var(--rudraksha-border);
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 8px 26px rgba(120, 20, 20, 0.08);
+  margin-bottom: 18px;
+}
+
+.rudraksha-search {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.rudraksha-controls label span,
+.rudraksha-search span {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6f2d2d;
+}
+
+.rudraksha-search input,
+.rudraksha-controls select {
+  width: 100%;
+  border: 1px solid var(--rudraksha-border);
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.93rem;
+}
+
+.rudraksha-search input:focus,
+.rudraksha-controls select:focus {
+  outline: none;
+  border-color: var(--rudraksha-primary);
+  box-shadow: 0 0 0 3px rgba(159, 29, 29, 0.15);
+}
+
+.rudraksha-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.rudraksha-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rudraksha-card {
+  background: #fff;
+  border: 1px solid var(--rudraksha-border);
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 10px 28px rgba(120, 20, 20, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.rudraksha-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 34px rgba(120, 20, 20, 0.13);
+}
+
+.rudraksha-sale {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(140deg, var(--rudraksha-primary), var(--rudraksha-accent));
+  z-index: 1;
+}
+
+.rudraksha-img-box {
+  height: 200px;
+  background: linear-gradient(180deg, #fff 0%, #fff6f6 100%);
+  display: grid;
+  place-items: center;
+  padding: 12px;
+}
+
+.rudraksha-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.rudraksha-card:hover .rudraksha-img-box img {
+  transform: scale(1.06);
+}
+
+.rudraksha-card-content {
+  padding: 12px;
+}
+
+.rudraksha-name {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--rudraksha-text);
+  min-height: 46px;
+}
+
+.rudraksha-desc {
+  margin: 8px 0 0;
+  font-size: 0.82rem;
+  color: #6b4a4a;
+  min-height: 36px;
+}
+
+.rudraksha-price {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.rudraksha-old {
+  font-size: 0.84rem;
+  text-decoration: line-through;
+  color: #9d7d7d;
+}
+
+.rudraksha-new {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--rudraksha-primary);
+}
+
+.rudraksha-card-meta {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.rudraksha-card-meta .stock {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.rudraksha-card-meta .stock.in {
+  background: #e7f8ef;
+  color: #1f7a49;
+}
+
+.rudraksha-card-meta .stock.out {
+  background: #ffeaea;
+  color: #b33a3a;
+}
+
+.rudraksha-card-meta button {
+  border: none;
+  background: var(--rudraksha-primary);
+  color: #fff;
+  border-radius: 9px;
+  padding: 8px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rudraksha-card-meta button:hover {
+  filter: brightness(1.08);
+}
+
+.rudraksha-empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  border: 1px dashed var(--rudraksha-border);
+  border-radius: 14px;
+  padding: 26px 16px;
+  background: var(--rudraksha-soft);
+}
+
+.rudraksha-empty-state h3 {
+  margin: 0;
+  color: var(--rudraksha-text);
+}
+
+.rudraksha-empty-state p {
+  margin: 6px 0 0;
+  color: #6b4a4a;
+}
+
+@media (max-width: 1080px) {
+  .rudraksha-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .rudraksha-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .rudraksha-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .rudraksha-page {
+    padding: 18px 12px 28px;
+  }
+
+  .rudraksha-toolbar {
+    padding: 12px;
+  }
+
+  .rudraksha-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .rudraksha-img-box {
+    height: 180px;
+  }
+}
+

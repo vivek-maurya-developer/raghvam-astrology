@@ -1,0 +1,39 @@
+.astro-card {
+  background-color: #ffe6e1;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+  max-width: 450px;
+}
+
+.astro-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Image */
+/* .astro-card-image {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.astro-card-image img {
+  max-width: 120px;
+  height: auto;
+} */
+
+/* Title */
+.astro-card-title {
+  font-size: 40px;
+  font-weight: 800;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.astro-card-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+}

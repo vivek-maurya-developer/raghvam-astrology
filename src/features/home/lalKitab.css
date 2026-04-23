@@ -1,0 +1,60 @@
+.lal-page {
+  min-height: 100vh;
+  padding: 34px 16px 72px;
+  background: linear-gradient(130deg, #fff4e7, #f5e7dc);
+  color: #3e2a24;
+}
+
+.lal-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.lal-path {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(168, 83, 58, 0.15);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.lal-layout {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 14px;
+}
+
+.lal-tabs,
+.lal-content {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 16px;
+  box-shadow: 0 12px 30px rgba(94, 48, 34, 0.16);
+}
+
+.lal-tabs {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.lal-tabs button {
+  border: 1px solid rgba(139, 77, 54, 0.25);
+  border-radius: 10px;
+  padding: 10px;
+  text-align: left;
+  background: #fff;
+  cursor: pointer;
+}
+
+.lal-tabs button.active {
+  background: #f8dcc9;
+}
+
+@media (max-width: 900px) {
+  .lal-layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">Ruby Ring</title>
+  <desc id="desc">Gold ring with ruby gemstone</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf3d6"/>
+      <stop offset="100%" stop-color="#f7d29b"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e9b84f"/>
+      <stop offset="50%" stop-color="#fff1a6"/>
+      <stop offset="100%" stop-color="#c9912f"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="24" fill="url(#bg)"/>
+  <ellipse cx="160" cy="132" rx="86" ry="38" fill="none" stroke="url(#band)" stroke-width="16"/>
+  <polygon points="160,52 188,80 160,108 132,80" fill="#cb1d3f" stroke="#8e1029" stroke-width="4"/>
+  <circle cx="160" cy="80" r="8" fill="#ffb1c1" opacity="0.8"/>
+  <path d="M132 108h56" stroke="#a97727" stroke-width="7" stroke-linecap="round"/>
+</svg>

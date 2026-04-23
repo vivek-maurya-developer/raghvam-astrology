@@ -1,0 +1,67 @@
+.num-page {
+  min-height: 100vh;
+  padding: 34px 16px 72px;
+  background: linear-gradient(130deg, #fff4df, #f7f0dc);
+  color: #3a2f1f;
+}
+
+.num-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.num-path {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(163, 120, 46, 0.15);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.num-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 14px;
+}
+
+.num-box,
+.num-list {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 16px;
+  box-shadow: 0 12px 30px rgba(105, 81, 37, 0.16);
+}
+
+.num-box select {
+  margin-top: 6px;
+  width: 100%;
+  border: 1px solid rgba(105, 81, 37, 0.28);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.num-list {
+  display: grid;
+  gap: 8px;
+}
+
+.num-list button {
+  border: 1px solid rgba(105, 81, 37, 0.2);
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.num-list button.active {
+  background: #f2e6c8;
+}
+
+@media (max-width: 900px) {
+  .num-grid {
+    grid-template-columns: 1fr;
+  }
+}

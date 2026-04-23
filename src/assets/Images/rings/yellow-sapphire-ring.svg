@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">Yellow Sapphire Ring</title>
+  <desc id="desc">Gold ring with yellow sapphire gemstone</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf6d4"/>
+      <stop offset="100%" stop-color="#e8d98e"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d7a73c"/>
+      <stop offset="50%" stop-color="#fff0a9"/>
+      <stop offset="100%" stop-color="#b88428"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="24" fill="url(#bg)"/>
+  <ellipse cx="160" cy="132" rx="86" ry="38" fill="none" stroke="url(#band)" stroke-width="16"/>
+  <polygon points="160,50 194,80 181,112 139,112 126,80" fill="#f0c028" stroke="#b58316" stroke-width="4"/>
+  <circle cx="160" cy="74" r="7" fill="#ffe794" opacity="0.95"/>
+  <path d="M132 108h56" stroke="#9f7423" stroke-width="7" stroke-linecap="round"/>
+</svg>

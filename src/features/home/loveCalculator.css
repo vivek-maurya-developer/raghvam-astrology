@@ -1,0 +1,231 @@
+:root {
+  --love-bg-a: #fde8cc;
+  --love-bg-b: #f4b6ae;
+  --love-ink: #2f1f1f;
+  --love-card: rgba(255, 255, 255, 0.86);
+  --love-accent: #b13f52;
+  --love-accent-2: #ea7c5a;
+  --love-shadow: 0 18px 45px rgba(110, 42, 42, 0.2);
+}
+
+.love-page {
+  min-height: 100vh;
+  padding: 36px 16px 72px;
+  background: radial-gradient(circle at 15% 20%, #fff4e7 0%, transparent 42%),
+    radial-gradient(circle at 88% 16%, #ffd9ce 0%, transparent 38%),
+    linear-gradient(140deg, var(--love-bg-a), var(--love-bg-b));
+  color: var(--love-ink);
+}
+
+.love-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.love-intro {
+  max-width: 720px;
+  margin-bottom: 24px;
+}
+
+.love-badge {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(177, 63, 82, 0.14);
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+.love-intro h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5.2vw, 3.3rem);
+  line-height: 1.1;
+}
+
+.love-intro p {
+  margin-top: 10px;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.love-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 18px;
+}
+
+.love-form,
+.love-result-card {
+  border-radius: 20px;
+  background: var(--love-card);
+  box-shadow: var(--love-shadow);
+  backdrop-filter: blur(3px);
+}
+
+.love-form {
+  display: grid;
+  gap: 10px;
+  padding: 22px;
+}
+
+.love-form label {
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.love-form input,
+.love-form select {
+  width: 100%;
+  border: 1px solid rgba(108, 64, 64, 0.2);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+  padding: 11px 12px;
+  font-size: 0.95rem;
+  color: #261515;
+}
+
+.love-form input:focus,
+.love-form select:focus {
+  outline: 2px solid rgba(177, 63, 82, 0.35);
+  border-color: transparent;
+}
+
+.love-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.love-actions button {
+  border: none;
+  border-radius: 10px;
+  padding: 11px 18px;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(120deg, var(--love-accent), var(--love-accent-2));
+  color: #fff;
+}
+
+.love-actions .ghost {
+  background: transparent;
+  border: 1px solid rgba(105, 44, 44, 0.32);
+  color: #3f2222;
+}
+
+.love-hint {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  color: #764141;
+}
+
+.love-result-card {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.love-empty-state h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.love-empty-state p {
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.score-wrap span {
+  font-size: 0.84rem;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.score-wrap strong {
+  display: block;
+  margin-top: 6px;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.score-bar {
+  height: 10px;
+  width: 100%;
+  margin-top: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.66);
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #fd8d7e, #c54c5f);
+  transition: width 0.45s ease;
+}
+
+.dynamic-info {
+  margin-top: 16px;
+}
+
+.dynamic-info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.dynamic-info p {
+  margin: 7px 0 10px;
+  line-height: 1.55;
+}
+
+.dynamic-info ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
+}
+
+.love-page.slow {
+  --love-bg-a: #fbead8;
+  --love-bg-b: #dfb7ab;
+  --love-accent: #a0543a;
+  --love-accent-2: #c78755;
+}
+
+.love-page.warm {
+  --love-bg-a: #ffe9d7;
+  --love-bg-b: #f6a9ad;
+  --love-accent: #b1464a;
+  --love-accent-2: #d87750;
+}
+
+.love-page.spark {
+  --love-bg-a: #ffe5d8;
+  --love-bg-b: #ef8ea0;
+  --love-accent: #9f2749;
+  --love-accent-2: #e26f5d;
+}
+
+@media (max-width: 900px) {
+  .love-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .love-page {
+    padding-top: 28px;
+  }
+}
+
+@media (max-width: 560px) {
+  .love-form,
+  .love-result-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .love-actions button {
+    width: 100%;
+  }
+}

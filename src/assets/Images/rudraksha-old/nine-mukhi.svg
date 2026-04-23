@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">9 Mukhi Rudraksha</title>
+  <desc id="desc">Stylized 9 Mukhi rudraksha bead illustration</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#efe4d7"/>
+      <stop offset="100%" stop-color="#a5642f"/>
+    </linearGradient>
+    <radialGradient id="bead" cx="48%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#9f4d1c"/>
+      <stop offset="100%" stop-color="#4e1d09"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="220" rx="24" fill="url(#bg)"/>
+  <ellipse cx="160" cy="112" rx="82" ry="88" fill="url(#bead)"/>
+  <g stroke="#2e1407" stroke-width="4.6" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M160 32v160"/>
+    <path d="M142 35c6 23 6 124 0 154"/>
+    <path d="M178 35c-6 23-6 124 0 154"/>
+    <path d="M124 42c6 22 6 112 0 143"/>
+    <path d="M196 42c-6 22-6 112 0 143"/>
+    <path d="M106 52c7 19 7 95 0 124"/>
+    <path d="M214 52c-7 19-7 95 0 124"/>
+    <path d="M90 66c7 16 7 67 0 92"/>
+    <path d="M230 66c-7 16-7 67 0 92"/>
+  </g>
+  <circle cx="160" cy="40" r="8" fill="#f2c885"/>
+</svg>

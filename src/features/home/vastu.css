@@ -1,0 +1,262 @@
+:root {
+  --v-bg-a: #e9f8ef;
+  --v-bg-b: #ddf0ff;
+  --v-text: #173a34;
+  --v-card: rgba(255, 255, 255, 0.9);
+  --v-accent: #1f8a70;
+  --v-accent-2: #2f7ec9;
+  --v-shadow: 0 16px 44px rgba(24, 70, 60, 0.16);
+}
+
+.vastu-page {
+  min-height: 100vh;
+  padding: 34px 16px 72px;
+  color: var(--v-text);
+  background:
+    radial-gradient(circle at 12% 15%, #f7fff8, transparent 36%),
+    radial-gradient(circle at 88% 10%, #f3f9ff, transparent 34%),
+    linear-gradient(130deg, var(--v-bg-a), var(--v-bg-b));
+}
+
+.vastu-shell {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.vastu-intro {
+  max-width: 760px;
+  margin-bottom: 22px;
+}
+
+.vastu-path {
+  display: inline-flex;
+  margin: 0 0 10px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  font-weight: 700;
+  background: rgba(31, 138, 112, 0.14);
+}
+
+.vastu-intro h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5.2vw, 3.2rem);
+  line-height: 1.08;
+}
+
+.vastu-intro p {
+  margin-top: 10px;
+  line-height: 1.62;
+}
+
+.vastu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.vastu-form,
+.vastu-report {
+  background: var(--v-card);
+  border-radius: 20px;
+  box-shadow: var(--v-shadow);
+  padding: 22px;
+}
+
+.vastu-form {
+  display: grid;
+  gap: 10px;
+}
+
+.vastu-form label {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.vastu-form select {
+  border: 1px solid rgba(23, 58, 52, 0.22);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.78);
+  color: #183932;
+}
+
+.vastu-form select:focus {
+  outline: 2px solid rgba(31, 138, 112, 0.35);
+  border-color: transparent;
+}
+
+.vastu-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.vastu-actions button {
+  border: none;
+  border-radius: 10px;
+  padding: 11px 16px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(120deg, var(--v-accent), var(--v-accent-2));
+}
+
+.vastu-actions .ghost {
+  color: #19453c;
+  border: 1px solid rgba(25, 69, 60, 0.3);
+  background: transparent;
+}
+
+.vastu-report {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.empty-state h3 {
+  margin: 0;
+}
+
+.empty-state p {
+  margin-top: 8px;
+  line-height: 1.55;
+}
+
+.score-panel span {
+  font-size: 0.84rem;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.score-panel strong {
+  display: block;
+  margin-top: 6px;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.score-track {
+  height: 10px;
+  width: 100%;
+  border-radius: 999px;
+  margin-top: 8px;
+  background: rgba(255, 255, 255, 0.74);
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #58c29d, #2f7ec9);
+  transition: width 0.45s ease;
+}
+
+.band-panel {
+  margin-top: 14px;
+}
+
+.band-panel h3 {
+  margin: 0;
+}
+
+.band-panel p {
+  margin-top: 7px;
+  line-height: 1.55;
+}
+
+.recommend-panel {
+  margin-top: 12px;
+}
+
+.recommend-panel h4 {
+  margin: 0 0 8px;
+}
+
+.recommend-panel ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
+}
+
+.info-strip {
+  margin-top: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: var(--v-shadow);
+  padding: 18px;
+}
+
+.info-strip h3 {
+  margin: 0;
+}
+
+.info-grid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.info-card {
+  border-radius: 12px;
+  padding: 12px;
+  background: rgba(31, 138, 112, 0.08);
+  border: 1px solid rgba(31, 138, 112, 0.18);
+  line-height: 1.45;
+  font-size: 0.9rem;
+}
+
+.vastu-page.restore {
+  --v-bg-a: #f6efe5;
+  --v-bg-b: #f1dfd7;
+  --v-accent: #ad6a48;
+  --v-accent-2: #c98a5f;
+}
+
+.vastu-page.steady {
+  --v-bg-a: #e8f8ef;
+  --v-bg-b: #daf1ff;
+  --v-accent: #1f8a70;
+  --v-accent-2: #2f7ec9;
+}
+
+.vastu-page.aligned {
+  --v-bg-a: #defbe9;
+  --v-bg-b: #d7f4ef;
+  --v-accent: #1f9b6d;
+  --v-accent-2: #317f8a;
+}
+
+@media (max-width: 940px) {
+  .vastu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .vastu-form,
+  .vastu-report,
+  .info-strip {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .vastu-actions {
+    flex-direction: column;
+  }
+
+  .vastu-actions button {
+    width: 100%;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}

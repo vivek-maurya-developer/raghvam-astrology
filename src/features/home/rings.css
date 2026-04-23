@@ -1,0 +1,260 @@
+.rings-page {
+  --rings-primary: #163d7d;
+  --rings-accent: #2a6fe1;
+  --rings-soft: #eaf2ff;
+  --rings-text: #1c2b42;
+  --rings-border: #d4e2fb;
+  padding: 26px 14px 42px;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(42, 111, 225, 0.18) 0, rgba(42, 111, 225, 0) 44%),
+    radial-gradient(circle at 100% 0%, rgba(22, 61, 125, 0.18) 0, rgba(22, 61, 125, 0) 46%),
+    linear-gradient(180deg, #f6f9ff 0%, #fff 100%);
+}
+
+.rings-container {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+}
+
+.rings-hero p {
+  margin: 0;
+  color: #345282;
+  font-size: 0.95rem;
+}
+
+.rings-hero h1 {
+  margin: 6px 0 16px;
+  font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+  color: var(--rings-text);
+}
+
+.rings-toolbar {
+  background: #fff;
+  border: 1px solid var(--rings-border);
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 8px 26px rgba(19, 51, 105, 0.12);
+  margin-bottom: 18px;
+}
+
+.rings-search {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.rings-controls label span,
+.rings-search span {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #32508a;
+}
+
+.rings-search input,
+.rings-controls select {
+  width: 100%;
+  border: 1px solid var(--rings-border);
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.93rem;
+}
+
+.rings-search input:focus,
+.rings-controls select:focus {
+  outline: none;
+  border-color: var(--rings-primary);
+  box-shadow: 0 0 0 3px rgba(42, 111, 225, 0.2);
+}
+
+.rings-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.rings-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ring-card {
+  background: #fff;
+  border: 1px solid var(--rings-border);
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 10px 26px rgba(19, 51, 105, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ring-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 36px rgba(19, 51, 105, 0.16);
+}
+
+.sale {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(140deg, var(--rings-primary), var(--rings-accent));
+  z-index: 1;
+}
+
+.img-box {
+  height: 200px;
+  background: linear-gradient(180deg, #fff 0%, #f3f8ff 100%);
+  display: grid;
+  place-items: center;
+  padding: 12px;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.ring-card:hover .img-box img {
+  transform: scale(1.05);
+}
+
+.card-content {
+  padding: 12px;
+}
+
+.name {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--rings-text);
+  min-height: 46px;
+}
+
+.desc {
+  margin: 8px 0 0;
+  font-size: 0.82rem;
+  color: #51698f;
+  min-height: 36px;
+}
+
+.price {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.old {
+  text-decoration: line-through;
+  color: #8295b2;
+  font-size: 0.84rem;
+}
+
+.new {
+  font-weight: 800;
+  color: var(--rings-primary);
+  font-size: 1.05rem;
+}
+
+.ring-card-meta {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.ring-card-meta .stock {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.ring-card-meta .stock.in {
+  background: #e8f6ff;
+  color: #1f6f9e;
+}
+
+.ring-card-meta .stock.out {
+  background: #ffeceb;
+  color: #b94b45;
+}
+
+.ring-card-meta button {
+  border: none;
+  background: var(--rings-primary);
+  color: #fff;
+  border-radius: 9px;
+  padding: 8px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ring-card-meta button:hover {
+  filter: brightness(1.08);
+}
+
+.rings-empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  border: 1px dashed var(--rings-border);
+  border-radius: 14px;
+  padding: 26px 16px;
+  background: var(--rings-soft);
+}
+
+.rings-empty-state h3 {
+  margin: 0;
+  color: var(--rings-text);
+}
+
+.rings-empty-state p {
+  margin: 6px 0 0;
+  color: #4f678e;
+}
+
+@media (max-width: 1080px) {
+  .rings-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .rings-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .rings-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .rings-page {
+    padding: 18px 12px 28px;
+  }
+
+  .rings-toolbar {
+    padding: 12px;
+  }
+
+  .rings-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .img-box {
+    height: 180px;
+  }
+}

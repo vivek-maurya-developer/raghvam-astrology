@@ -1,0 +1,99 @@
+.testimonials {
+  background: #1f2f1e;
+  padding: 70px 20px;
+  color: white;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 34px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cards {
+  display: flex;
+  gap: 30px;
+}
+
+.card {
+  background: #e5e5e5;
+  color: #000;
+  border-radius: 24px;
+  padding: 20px;
+  width: 260px;
+  transform: scale(0.85);
+  opacity: 0.6;
+  transition: 0.4s;
+}
+
+.card.active {
+  transform: scale(1.05);
+  opacity: 1;
+}
+
+.image-wrap {
+  position: relative;
+}
+
+.image-wrap img {
+  width: 100%;
+  border-radius: 18px;
+}
+
+.play {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: white;
+  color: black;
+  border-radius: 50%;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.card h3 {
+  color: #ff7a18;
+  margin-top: 12px;
+}
+
+.card h4 {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.quote {
+  font-size: 14px;
+  font-style: italic;
+  margin-bottom: 6px;
+}
+
+.arrow {
+  position: absolute;
+  font-size: 40px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.arrow.left {
+  left: 0;
+}
+
+.arrow.right {
+  right: 0;
+}
